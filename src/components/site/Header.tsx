@@ -14,8 +14,8 @@ export default async function Header() {
         <Link href={routes.home} className="brand">
           <img src="/assets/mark.png" alt="" width="38" height="38" className="brand__mark" />
           <span className="brand__text">
-            <span className="brand__name">Spectrum</span>
-            <span className="brand__tag">IT SOLUTIONS LTD.</span>
+            <span className="brand__name">Spectrum IT</span>
+            <span className="brand__tag">SOLUTIONS LTD.</span>
           </span>
           <span className="sr-only">Spectrum IT Solutions home</span>
         </Link>
