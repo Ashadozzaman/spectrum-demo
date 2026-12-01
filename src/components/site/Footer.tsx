@@ -7,7 +7,7 @@ const projectSites = [
   "www.licence.gov.bd",
   "www.ocd.org.bd",
   "www.tcbsheba.com",
-  "www.ecourt.gov.bd",
+  "ecourt.gov.bd",
   "www.sobticket.com",
 ];
 
@@ -45,7 +45,7 @@ export default function Footer() {
         <nav aria-label="Valuable projects" className="footer-col">
           <h2 className="footer-col__title">VALUABLE PROJECTS</h2>
           {projectSites.map((site) => (
-            <a key={site} href={`https://${site}`} className="footer-link">{site}</a>
+            <a key={site} target="_blank" href={`https://${site}`} className="footer-link">{site}</a>
           ))}
         </nav>
         <nav aria-label="Quick links" className="footer-col">

@@ -80,7 +80,7 @@ export default function CaseStudies() {
     
                 <article className="case-card" aria-hidden="true">
                   <div className="case-card__media">
-                    <img src="/assets/cs-ecourt.webp" alt="Industrial e-Court login screen over a courtroom gavel background"
+                    <img src="/assets/cs-ecourt.png" alt="Industrial e-Court login screen over a courtroom gavel background"
                       className="case-card__img" />
                     <div className="case-card__shade"></div>
                     <div className="case-card__caption">
@@ -246,7 +246,7 @@ export default function CaseStudies() {
               </div>
             </article>
             <article className="case-tile">
-              <div className="case-tile__media"><img src="/assets/cs-ecourt.webp"
+              <div className="case-tile__media"><img src="/assets/cs-ecourt.png"
                   alt="Industrial e-Court login screen over a courtroom gavel background" loading="lazy"
                   className="case-card__img" /></div>
               <div className="case-tile__body">
